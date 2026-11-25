@@ -28,3 +28,6 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project architecture
+- Keep public studio content in distinct TanStack file routes and share presentation through reusable UI; this preserves direct navigation and page-specific metadata.
